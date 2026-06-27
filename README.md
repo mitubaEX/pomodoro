@@ -46,6 +46,40 @@ Pomodoro/
 ├── Assets.xcassets/       # AppIcon / AccentColor
 └── Preview Content/
 Pomodoro.xcodeproj/        # Xcode プロジェクト
+web/                       # Web (PWA) 版
+```
+
+## Web (PWA) 版
+
+iOS 版と機能等価な PWA 実装が `web/` 配下にあります。Vanilla JS + Vite + Vitest。
+
+### 開発
+
+```sh
+cd web
+npm install
+npm run dev      # Vite dev サーバ
+npm test         # Vitest (red/green)
+npm run build    # dist/ に静的アセット出力
+```
+
+ビルド成果物 `web/dist/` を任意の HTTPS 静的ホスティング (GitHub Pages 等) に配信すれば、iOS / Android の「ホーム画面に追加」でインストール可能です。
+
+### Web 版の構成
+
+```
+web/
+├── index.html
+├── src/
+│   ├── main.js        # DOM 連結 / 通知 / SW 登録
+│   ├── timer.js       # PomodoroTimer (純粋ロジック)
+│   ├── storage.js     # localStorage で当日カウント保持
+│   └── style.css
+├── public/
+│   ├── manifest.webmanifest
+│   ├── sw.js
+│   └── icons/         # 192 / 512 SVG
+└── tests/             # Vitest テスト
 ```
 
 ## ライセンス

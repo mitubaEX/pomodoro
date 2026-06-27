@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#e74c3c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Pomodoro">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-192.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.svg">
+  <link rel="stylesheet" href="./src/style.css">
+  <title>Pomodoro</title>
+</head>
+<body>
+  <main class="app">
+    <h1 id="session-label" class="session-label work">作業中</h1>
+    <div id="time-display" class="time-display">25:00</div>
+    <p class="iteration-label">本日のイテレーション: <span id="iteration-count">0</span> 回</p>
+    <div class="controls">
+      <button id="toggle-btn" class="btn btn-start" type="button">開始</button>
+      <button id="reset-btn" class="btn btn-reset" type="button">リセット</button>
+    </div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
