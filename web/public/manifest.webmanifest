@@ -2,7 +2,7 @@
   "name": "Pomodoro",
   "short_name": "Pomodoro",
   "description": "シンプルな 25/5 分 Pomodoro タイマー",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",

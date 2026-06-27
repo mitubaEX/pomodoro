@@ -65,6 +65,13 @@ npm run build    # dist/ に静的アセット出力
 
 ビルド成果物 `web/dist/` を任意の HTTPS 静的ホスティング (GitHub Pages 等) に配信すれば、iOS / Android の「ホーム画面に追加」でインストール可能です。
 
+### iOS ホーム画面 PWA の動作確認
+
+- Safari でホーム画面に追加 → アプリを一度完全に閉じてから再起動しても起動できること
+- DevTools / Web Inspector で `start_url` のレスポンスが 200 (リダイレクトなし) で返ること
+- Application パネルで Service Worker の Cache 名 (`pomodoro-vN`) が更新されていること
+- サブパス配信 (例: `https://example.com/pomodoro/`) する場合は `web/public/manifest.webmanifest` の `start_url` / `scope` をその実 URL に揃える
+
 ### Web 版の構成
 
 ```
